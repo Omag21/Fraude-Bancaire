@@ -1,0 +1,13 @@
+.git
+.gitignore
+.venv
+.tmp
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb
+notebooks/
+tests/
+README.md
+cahier_des_charges_detection_fraude_bancaire_DL.pdf

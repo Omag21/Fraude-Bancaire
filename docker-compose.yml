@@ -1,0 +1,10 @@
+services:
+  fraud-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fraud-detection-api
+    ports:
+      - "8001:8001"
+    environment:
+      PORT: 8001

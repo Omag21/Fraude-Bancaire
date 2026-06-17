@@ -1,0 +1,6 @@
+Conversion de la transaction en DataFrame...
+Chargement des colonnes de caractéristiques...
+Nombre de colonnes attendues : 59
+Nombre de colonnes actuelles : 9
+Nombre de colonnes après réindexation : 59
+INFO:     127.0.0.1:61516 - "POST /predict HTTP/1.1" 200 OK
